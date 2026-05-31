@@ -1,0 +1,35 @@
+# ── Database ──────────────────────────────────────────────────────────────────
+# All *.db files excluded EXCEPT the slim app database at root
+*.db
+!ecommerce.db
+
+# Raw SQL dump (too large for GitHub)
+*.sql
+
+# ── Credentials & Environment ─────────────────────────────────────────────────
+.env
+*.env
+
+# ── Python Cache ──────────────────────────────────────────────────────────────
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# ── Jupyter ───────────────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb
+
+# ── Large Raw Data Files ──────────────────────────────────────────────────────
+*.csv
+*.zip
+*.tar.gz
+
+# ── Temporary Utility Scripts ─────────────────────────────────────────────────
+inspect_db.py
+build_slim_db.py
+
+# ── OS & Editor Junk ─────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+*.swp
